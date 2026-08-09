@@ -21,7 +21,7 @@ document.querySelectorAll('.accordion-item.locked').forEach(function (item) {
 
   toggle.addEventListener('click', function () {
     if (!previousUnlocked()) {
-      hint.hidden = false;
+      hint.hidden = !hint.hidden;
       return;
     }
     hint.hidden = true;
