@@ -19,21 +19,21 @@ In `index.html` jedes Kapitel anpassen:
 
 ## Codes fuer Kapitel 2-10
 
-Jedes gesperrte Kapitel (`div.accordion-item.locked`) hat ein `data-code="..."` Attribut in `index.html`. Die ersten Buchstaben der 9 Codes (Kapitel 2-10) ergeben zusammen "KOCHAMCIE" (Kapitel 2=K, 3=O, 4=C, 5=H, 6=A, 7=M, 8=C, 9=I, 10=E):
+Jedes gesperrte Kapitel (`div.accordion-item.locked`) hat ein `data-code="..."` Attribut in `index.html`. Der Buchstabe von "KOCHAMCIE" wandert pro Kapitel eine Position weiter durch den Code (Format `XXXX-XXXX`, Positionen 1-8, Bindestrich zaehlt nicht mit):
 
-| Kapitel | Code |
-|---|---|
-| 2 | KK9W-6NGS |
-| 3 | OBF2-OKK8 |
-| 4 | CPXE-MRHL |
-| 5 | HZW8-5004 |
-| 6 | AS1K-WTA3 |
-| 7 | MLBE-238Y |
-| 8 | CRE0-FRYU |
-| 9 | IS4M-2PYB |
-| 10 | EI65-NMJY |
+| Kapitel | Code | Buchstabe an Position |
+|---|---|---|
+| 2 | KKCH-LIGD | 1 (K) |
+| 3 | XOVC-EI9Q | 2 (O) |
+| 4 | 7DC1-X5SA | 3 (C) |
+| 5 | 9B8H-40WZ | 4 (H) |
+| 6 | 12H9-A1BR | 5 (A) |
+| 7 | GPJZ-UM11 | 6 (M) |
+| 8 | BY02-8ACS | 7 (C) |
+| 9 | 5RZ8-XA6I | 8 (I) |
+| 10 | E71E-OLY2 | 1 (E, Position wieder von vorne) |
 
-Format `XXXX-XXXX`. Codes im HTML direkt anpassen falls gewuenscht und den Mitgliedern der Familie separat mitteilen (z.B. per Nachricht). Gross-/Kleinschreibung und der Bindestrich sind beim Eingeben egal (Vergleich normalisiert und ist case-insensitive). Die Codes sind rein clientseitig und dienen nur als spielerische Sperre, kein echter Schutz.
+Codes im HTML direkt anpassen falls gewuenscht und den Mitgliedern der Familie separat mitteilen (z.B. per Nachricht). Gross-/Kleinschreibung und der Bindestrich sind beim Eingeben egal (Vergleich normalisiert und ist case-insensitive). Die Codes sind rein clientseitig und dienen nur als spielerische Sperre, kein echter Schutz.
 
 ## Lokal ansehen
 
