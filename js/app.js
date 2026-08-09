@@ -11,7 +11,7 @@ document.querySelectorAll('.accordion-item.locked').forEach(function (item) {
   });
 
   function tryUnlock() {
-    if (input.value.trim() === item.dataset.code) {
+    if (input.value.trim().toUpperCase() === item.dataset.code.toUpperCase()) {
       item.classList.remove('locked');
       item.classList.add('open');
       gate.hidden = true;
