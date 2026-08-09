@@ -10,8 +10,12 @@ document.querySelectorAll('.accordion-item.locked').forEach(function (item) {
     item.classList.toggle('open');
   });
 
+  function normalize(code) {
+    return code.replace(/[\s-]/g, '').toUpperCase();
+  }
+
   function tryUnlock() {
-    if (input.value.trim().toUpperCase() === item.dataset.code.toUpperCase()) {
+    if (normalize(input.value) === normalize(item.dataset.code)) {
       item.classList.remove('locked');
       item.classList.add('open');
       gate.hidden = true;

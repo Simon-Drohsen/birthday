@@ -23,17 +23,17 @@ Jedes gesperrte Kapitel (`div.accordion-item.locked`) hat ein `data-code="..."` 
 
 | Kapitel | Code |
 |---|---|
-| 2 | K111 |
-| 3 | O287 |
-| 4 | C475 |
-| 5 | H912 |
-| 6 | A031 |
-| 7 | M904 |
-| 8 | C039 |
-| 9 | I026 |
-| 10 | E414 |
+| 2 | KK9W-6NGS |
+| 3 | OBF2-OKK8 |
+| 4 | CPXE-MRHL |
+| 5 | HZW8-5004 |
+| 6 | AS1K-WTA3 |
+| 7 | MLBE-238Y |
+| 8 | CRE0-FRYU |
+| 9 | IS4M-2PYB |
+| 10 | EI65-NMJY |
 
-Codes im HTML direkt anpassen falls gewuenscht (Gross-/Kleinschreibung egal, Vergleich ist case-insensitive) und den Mitgliedern der Familie separat mitteilen (z.B. per Nachricht). Die Codes sind rein clientseitig und dienen nur als spielerische Sperre, kein echter Schutz.
+Format `XXXX-XXXX`. Codes im HTML direkt anpassen falls gewuenscht und den Mitgliedern der Familie separat mitteilen (z.B. per Nachricht). Gross-/Kleinschreibung und der Bindestrich sind beim Eingeben egal (Vergleich normalisiert und ist case-insensitive). Die Codes sind rein clientseitig und dienen nur als spielerische Sperre, kein echter Schutz.
 
 ## Lokal ansehen
 
