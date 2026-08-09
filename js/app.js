@@ -1,12 +1,25 @@
+var allItems = document.querySelectorAll('.accordion-item');
+
 document.querySelectorAll('.accordion-item.locked').forEach(function (item) {
+  var index = Array.prototype.indexOf.call(allItems, item);
   var toggle = item.querySelector('.accordion-toggle');
+  var hint = item.querySelector('.order-hint');
   var input = item.querySelector('.code-input');
   var submit = item.querySelector('.code-submit');
   var error = item.querySelector('.code-error');
   var gate = item.querySelector('.code-gate');
   var content = item.querySelector('.accordion-content');
 
+  function previousUnlocked() {
+    return index === 0 || !allItems[index - 1].classList.contains('locked');
+  }
+
   toggle.addEventListener('click', function () {
+    if (!previousUnlocked()) {
+      hint.hidden = false;
+      return;
+    }
+    hint.hidden = true;
     item.classList.toggle('open');
   });
 

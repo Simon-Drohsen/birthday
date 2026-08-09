@@ -104,6 +104,13 @@ body {
   background-color: #f2e8d5;
 }
 
+.order-hint {
+  margin: 0;
+  padding: 0 1.25rem 0.9rem;
+  color: #a4453a;
+  font-size: 0.9rem;
+}
+
 .accordion-body {
   display: none;
 }

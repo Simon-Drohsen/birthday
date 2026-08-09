@@ -1,6 +1,6 @@
 # Happy Birthday, Mama
 
-Einfache Single-Page-Website zum 50. Geburtstag. Keine Navigation, beiges Design, mehrere aufklappbare Kapitel mit Text pro Element. Kapitel 2-10 sind mit einem einfachen Code gesichert.
+Einfache Single-Page-Website zum 50. Geburtstag. Keine Navigation, beiges Design, mehrere aufklappbare Kapitel mit Text pro Element. Alle Kapitel sind mit einem einfachen Code gesichert und muessen der Reihe nach freigeschaltet werden - ein Kapitel laesst sich erst oeffnen, wenn das vorherige geloest ist.
 
 ## Struktur
 
