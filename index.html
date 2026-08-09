@@ -23,13 +23,23 @@
 
   <main class="accordion">
 
-    <details class="accordion-item">
-      <summary>Kapitel 1 - TODO: Titel</summary>
-      <div class="accordion-content">
-        <div class="placeholder-img"></div>
-        <p>TODO: Text fuer Kapitel 1 einfuegen.</p>
+    <div class="accordion-item locked" data-code="1A2B-3C4D">
+      <button type="button" class="accordion-toggle">Kapitel 1 - TODO: Titel</button>
+      <div class="accordion-body">
+        <div class="code-gate">
+          <p>Dieses Kapitel ist verschluesselt. Code eingeben zum Freischalten:</p>
+          <div class="code-gate-row">
+            <input type="text" class="code-input" placeholder="XXXX-XXXX" aria-label="Code" autocomplete="off">
+            <button type="button" class="code-submit">Freischalten</button>
+          </div>
+          <p class="code-error" hidden>Falscher Code, versuch's nochmal.</p>
+        </div>
+        <div class="accordion-content" hidden>
+          <div class="placeholder-img"></div>
+          <p>TODO: Text fuer Kapitel 1 einfuegen.</p>
+        </div>
       </div>
-    </details>
+    </div>
 
     <div class="accordion-item locked" data-code="KKCH-LIGD">
       <button type="button" class="accordion-toggle">Kapitel 2 - TODO: Titel</button>
