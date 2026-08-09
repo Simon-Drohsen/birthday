@@ -51,18 +51,23 @@ body {
   overflow: hidden;
 }
 
-.accordion-item summary {
+.accordion-item summary,
+.accordion-item .accordion-toggle {
   cursor: pointer;
   list-style: none;
-  padding: 0.9rem 1.25rem;
+  padding: 0.9rem 2.5rem 0.9rem 1.25rem;
   min-height: 44px;
+  width: 100%;
   display: flex;
   align-items: center;
   font-size: clamp(1rem, 2.2vw, 1.15rem);
   font-weight: bold;
   color: #6b4e34;
+  background: none;
+  border: none;
+  font-family: inherit;
+  text-align: left;
   position: relative;
-  padding-right: 2.5rem;
   transition: background-color 0.2s ease;
 }
 
@@ -70,7 +75,8 @@ body {
   display: none;
 }
 
-.accordion-item summary::after {
+.accordion-item summary::after,
+.accordion-item .accordion-toggle::after {
   content: "+";
   position: absolute;
   right: 1.25rem;
@@ -82,12 +88,79 @@ body {
   transition: transform 0.2s ease;
 }
 
-.accordion-item[open] summary::after {
+.accordion-item[open] summary::after,
+.accordion-item.open .accordion-toggle::after {
   transform: translateY(-50%) rotate(45deg);
 }
 
-.accordion-item summary:hover {
+.accordion-item.locked .accordion-toggle::after {
+  content: "🔒";
+  font-size: 1.1rem;
+  transform: translateY(-50%);
+}
+
+.accordion-item summary:hover,
+.accordion-item .accordion-toggle:hover {
   background-color: #f2e8d5;
+}
+
+.accordion-body {
+  display: none;
+}
+
+.accordion-item.open .accordion-body {
+  display: block;
+}
+
+.code-gate {
+  padding: 1.25rem;
+}
+
+.code-gate p {
+  margin: 0 0 0.75rem;
+  color: #5a4b3c;
+}
+
+.code-gate-row {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.code-input {
+  flex: 1 1 140px;
+  min-width: 0;
+  padding: 0.6rem 0.75rem;
+  min-height: 44px;
+  border: 1px solid #d8c7a8;
+  border-radius: 6px;
+  background: #fffefb;
+  font-family: inherit;
+  font-size: 1rem;
+  color: #4a3f35;
+}
+
+.code-submit {
+  padding: 0.6rem 1rem;
+  min-height: 44px;
+  border: none;
+  border-radius: 6px;
+  background: #a98a63;
+  color: #fffaf0;
+  font-family: inherit;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.code-submit:hover {
+  background-color: #93724d;
+}
+
+.code-error {
+  margin: 0.75rem 0 0;
+  color: #a4453a;
+  font-size: 0.9rem;
 }
 
 .accordion-content {
@@ -96,6 +169,10 @@ body {
   flex-direction: row;
   gap: 1.25rem;
   align-items: flex-start;
+}
+
+.accordion-content[hidden] {
+  display: none;
 }
 
 .placeholder-img {
