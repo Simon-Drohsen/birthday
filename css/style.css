@@ -1,0 +1,131 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #f5efe3;
+  color: #4a3f35;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.5;
+  padding: clamp(1rem, 4vw, 2.5rem) clamp(1rem, 5vw, 3rem);
+}
+
+.site-header {
+  text-align: center;
+  margin-bottom: clamp(1.5rem, 5vw, 3rem);
+}
+
+.site-header h1 {
+  margin: 0 0 0.4rem;
+  font-size: clamp(1.8rem, 6vw, 3rem);
+  color: #7a5c3e;
+}
+
+.site-header .subtitle {
+  margin: 0;
+  font-size: clamp(1rem, 2.5vw, 1.3rem);
+  color: #8a7563;
+}
+
+.accordion {
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(0.75rem, 2vw, 1.25rem);
+}
+
+.accordion-item {
+  background: #fffaf0;
+  border: 1px solid #e3d5bd;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(122, 92, 62, 0.12);
+  overflow: hidden;
+}
+
+.accordion-item summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 0.9rem 1.25rem;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  font-size: clamp(1rem, 2.2vw, 1.15rem);
+  font-weight: bold;
+  color: #6b4e34;
+  position: relative;
+  padding-right: 2.5rem;
+  transition: background-color 0.2s ease;
+}
+
+.accordion-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.accordion-item summary::after {
+  content: "+";
+  position: absolute;
+  right: 1.25rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.4rem;
+  line-height: 1;
+  color: #a98a63;
+  transition: transform 0.2s ease;
+}
+
+.accordion-item[open] summary::after {
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.accordion-item summary:hover {
+  background-color: #f2e8d5;
+}
+
+.accordion-content {
+  padding: 0 1.25rem 1.25rem;
+  display: flex;
+  flex-direction: row;
+  gap: 1.25rem;
+  align-items: flex-start;
+}
+
+.placeholder-img {
+  flex: 0 0 160px;
+  width: 160px;
+  aspect-ratio: 4 / 3;
+  background: #d8d0c2;
+  border-radius: 8px;
+}
+
+.accordion-content p {
+  flex: 1 1 auto;
+  margin: 0;
+  color: #5a4b3c;
+}
+
+@media (max-width: 768px) {
+  .placeholder-img {
+    flex: 0 0 120px;
+    width: 120px;
+  }
+}
+
+@media (max-width: 480px) {
+  .accordion-content {
+    flex-direction: column;
+  }
+
+  .placeholder-img {
+    width: 100%;
+    flex: none;
+  }
+}
