@@ -14,6 +14,11 @@ document.querySelectorAll('.accordion-item.locked').forEach(function (item) {
     return index === 0 || !allItems[index - 1].classList.contains('locked');
   }
 
+  if (index > 0) {
+    var previousTitle = allItems[index - 1].querySelector('.accordion-toggle').textContent;
+    hint.textContent = 'Bitte zuerst "' + previousTitle + '" freischalten.';
+  }
+
   toggle.addEventListener('click', function () {
     if (!previousUnlocked()) {
       hint.hidden = false;
