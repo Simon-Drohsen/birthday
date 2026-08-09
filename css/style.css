@@ -165,44 +165,13 @@ body {
 
 .accordion-content {
   padding: 1.25rem;
-  display: flex;
-  flex-direction: row;
-  gap: 1.25rem;
-  align-items: flex-start;
 }
 
 .accordion-content[hidden] {
   display: none;
 }
 
-.placeholder-img {
-  flex: 0 0 160px;
-  width: 160px;
-  aspect-ratio: 4 / 3;
-  background: #d8d0c2;
-  border-radius: 8px;
-}
-
 .accordion-content p {
-  flex: 1 1 auto;
   margin: 0;
   color: #5a4b3c;
-}
-
-@media (max-width: 768px) {
-  .placeholder-img {
-    flex: 0 0 120px;
-    width: 120px;
-  }
-}
-
-@media (max-width: 480px) {
-  .accordion-content {
-    flex-direction: column;
-  }
-
-  .placeholder-img {
-    width: 100%;
-    flex: none;
-  }
 }
